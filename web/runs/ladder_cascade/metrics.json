@@ -1,0 +1,62 @@
+{
+  "nodes": 18,
+  "synapses": 66,
+  "layers": 2,
+  "hidden": 10,
+  "learnable_synapses": 66,
+  "learnable_ratio": 1.0,
+  "critical_path_ticks": 2,
+  "energy_proxy": 35.71677706357879,
+  "seed": 0,
+  "task": {
+    "name": "multiplier2x2",
+    "n_inputs": 4,
+    "n_outputs": 4,
+    "n_patterns": 16,
+    "ticks": 8,
+    "readout_ticks": 2,
+    "readout_mode": "any_tick",
+    "temporal": false,
+    "has_reference_topology": true,
+    "intermediate_target_depths": [
+      1
+    ],
+    "tags": {
+      "n_bits": 2,
+      "family": "arithmetic",
+      "bit_order": "lsb_first"
+    },
+    "description": "2-bit array multiplier, least-significant-bit-first: 16 patterns, AND array plus carry chain, 4 partial products."
+  },
+  "condition": {
+    "task": "multiplier2x2",
+    "rule": "graded_trace",
+    "seed": 0,
+    "epochs_run": 120
+  },
+  "accuracy": 0.828125,
+  "accuracy_worst_bit": 0.5625,
+  "case_accuracy": 0.375,
+  "spikes_per_case": 6.1875,
+  "convergence_epoch": null,
+  "budget_violations": [],
+  "cost": {
+    "neurons": 18,
+    "synapses": 66,
+    "layers": 2,
+    "hidden_neurons": 10,
+    "max_fan_in": 9,
+    "max_fan_out": 14,
+    "critical_path_ticks": 2,
+    "spikes_per_inference": 14.0,
+    "energy_proxy": 35.71677706357879,
+    "mapping_feasible": null,
+    "violations": [],
+    "learnable_synapses": 66,
+    "learnable_synapse_ratio": 1.0,
+    "notes": [
+      "energy_proxy = sum over synapses (pre_spike_count[pre] * |weight|) [dimensionless proxy for comparison between architectures, not a measured energy]",
+      "spike counts not supplied: assumed 1.0 spike per neuron over the window (documented neutral fallback)"
+    ]
+  }
+}

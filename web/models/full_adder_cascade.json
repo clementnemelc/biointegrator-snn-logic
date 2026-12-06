@@ -1,0 +1,761 @@
+{
+  "metadata": {
+    "name": "full_adder:initial",
+    "schema_version": 2,
+    "package_version": "2.0.0",
+    "created_utc": "2026-10-07T17:30:55Z",
+    "seed": 0,
+    "params": {
+      "neuron": {
+        "threshold": 0.5,
+        "v_pos_leak": 0.9,
+        "v_neg_leak": 0.1,
+        "v_reset": -1.0,
+        "refrac_abs": 2,
+        "refrac_rel": 5,
+        "rel_alpha": 1.5,
+        "delay_line_size": 10
+      },
+      "synapse": {
+        "weight_min": 0.0,
+        "weight_max": 1.0,
+        "delay": 1,
+        "round_decimals": null
+      },
+      "sim": {
+        "ticks_per_trial": 8,
+        "readout_ticks": 2,
+        "phase_order": "INHIB_FIRST",
+        "record_spikes": false,
+        "clamp_overlong_delay": false,
+        "strict": true
+      }
+    },
+    "nodes_count": 14,
+    "synapses_count": 42,
+    "layers_count": 2,
+    "learnable_synapses": 15,
+    "learnable_synapse_ratio": 0.35714285714285715,
+    "git_commit": "6f488c56fae909f906b6602fc4be03c2662b9a08",
+    "notes": [
+      "bench.Trainer(cascade, seed=0, epochs=200)"
+    ]
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Input_0",
+      "depth": 0,
+      "index": 0,
+      "role": "input",
+      "type": "input",
+      "excitatory": true,
+      "threshold": 0.5,
+      "frozen": true,
+      "v1_id": null
+    },
+    {
+      "id": 1,
+      "label": "Input_1",
+      "depth": 0,
+      "index": 1,
+      "role": "input",
+      "type": "input",
+      "excitatory": true,
+      "threshold": 0.5,
+      "frozen": true,
+      "v1_id": null
+    },
+    {
+      "id": 2,
+      "label": "Input_2",
+      "depth": 0,
+      "index": 2,
+      "role": "input",
+      "type": "input",
+      "excitatory": true,
+      "threshold": 0.5,
+      "frozen": true,
+      "v1_id": null
+    },
+    {
+      "id": 5,
+      "label": "Hid_Exc_3_0",
+      "depth": 0,
+      "index": 3,
+      "role": "hidden",
+      "type": "hidden",
+      "excitatory": true,
+      "threshold": 1.0,
+      "frozen": true,
+      "v1_id": null
+    },
+    {
+      "id": 6,
+      "label": "Hid_Inh_3_1",
+      "depth": 0,
+      "index": 4,
+      "role": "hidden",
+      "type": "hidden",
+      "excitatory": false,
+      "threshold": 1.0,
+      "frozen": true,
+      "v1_id": null
+    },
+    {
+      "id": 7,
+      "label": "Hid_Inh_4_0",
+      "depth": 0,
+      "index": 5,
+      "role": "hidden",
+      "type": "hidden",
+      "excitatory": false,
+      "threshold": 1.0,
+      "frozen": true,
+      "v1_id": null
+    },
+    {
+      "id": 8,
+      "label": "Hid_Exc_4_0",
+      "depth": 0,
+      "index": 6,
+      "role": "hidden",
+      "type": "hidden",
+      "excitatory": true,
+      "threshold": 1.0,
+      "frozen": true,
+      "v1_id": null
+    },
+    {
+      "id": 9,
+      "label": "Hid_Inh_4_1",
+      "depth": 0,
+      "index": 7,
+      "role": "hidden",
+      "type": "hidden",
+      "excitatory": false,
+      "threshold": 1.0,
+      "frozen": true,
+      "v1_id": null
+    },
+    {
+      "id": 10,
+      "label": "Hid_Exc_4_0",
+      "depth": 0,
+      "index": 8,
+      "role": "hidden",
+      "type": "hidden",
+      "excitatory": true,
+      "threshold": 1.0,
+      "frozen": true,
+      "v1_id": null
+    },
+    {
+      "id": 11,
+      "label": "Hid_Inh_4_1",
+      "depth": 0,
+      "index": 9,
+      "role": "hidden",
+      "type": "hidden",
+      "excitatory": false,
+      "threshold": 1.0,
+      "frozen": true,
+      "v1_id": null
+    },
+    {
+      "id": 12,
+      "label": "Hid_Exc_3_0",
+      "depth": 0,
+      "index": 10,
+      "role": "hidden",
+      "type": "hidden",
+      "excitatory": true,
+      "threshold": 1.0,
+      "frozen": false,
+      "v1_id": null
+    },
+    {
+      "id": 13,
+      "label": "Hid_Inh_3_1",
+      "depth": 0,
+      "index": 11,
+      "role": "hidden",
+      "type": "hidden",
+      "excitatory": false,
+      "threshold": 1.0,
+      "frozen": false,
+      "v1_id": null
+    },
+    {
+      "id": 3,
+      "label": "Output_0",
+      "depth": 1,
+      "index": 0,
+      "role": "output",
+      "type": "output",
+      "excitatory": true,
+      "threshold": 0.5,
+      "frozen": false,
+      "v1_id": null
+    },
+    {
+      "id": 4,
+      "label": "Output_1",
+      "depth": 1,
+      "index": 1,
+      "role": "output",
+      "type": "output",
+      "excitatory": true,
+      "threshold": 0.5,
+      "frozen": false,
+      "v1_id": null
+    }
+  ],
+  "edges": [
+    {
+      "id": 0,
+      "source": 0,
+      "target": 3,
+      "weight": 0.8957581782544327,
+      "delay": 2,
+      "sign": 1,
+      "plastic": true,
+      "frozen": false,
+      "learnable": true,
+      "origin": "handwired"
+    },
+    {
+      "id": 1,
+      "source": 0,
+      "target": 4,
+      "weight": 0.49808030578960183,
+      "delay": 2,
+      "sign": 1,
+      "plastic": true,
+      "frozen": false,
+      "learnable": true,
+      "origin": "handwired"
+    },
+    {
+      "id": 2,
+      "source": 1,
+      "target": 3,
+      "weight": 0.42600079925411705,
+      "delay": 2,
+      "sign": 1,
+      "plastic": true,
+      "frozen": false,
+      "learnable": true,
+      "origin": "handwired"
+    },
+    {
+      "id": 3,
+      "source": 1,
+      "target": 4,
+      "weight": 0.49799967508662174,
+      "delay": 2,
+      "sign": 1,
+      "plastic": true,
+      "frozen": false,
+      "learnable": true,
+      "origin": "handwired"
+    },
+    {
+      "id": 4,
+      "source": 2,
+      "target": 3,
+      "weight": 0.9068864189915486,
+      "delay": 2,
+      "sign": 1,
+      "plastic": true,
+      "frozen": false,
+      "learnable": true,
+      "origin": "handwired"
+    },
+    {
+      "id": 5,
+      "source": 2,
+      "target": 4,
+      "weight": 0.4995983767569875,
+      "delay": 2,
+      "sign": 1,
+      "plastic": true,
+      "frozen": false,
+      "learnable": true,
+      "origin": "handwired"
+    },
+    {
+      "id": 6,
+      "source": 0,
+      "target": 5,
+      "weight": 0.5731854740598217,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 7,
+      "source": 1,
+      "target": 5,
+      "weight": 0.6035548734773254,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 8,
+      "source": 2,
+      "target": 5,
+      "weight": 0.5576101245071291,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 9,
+      "source": 5,
+      "target": 3,
+      "weight": 0.6121227587194091,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": false,
+      "learnable": true,
+      "origin": "grown"
+    },
+    {
+      "id": 10,
+      "source": 0,
+      "target": 6,
+      "weight": 0.6249010663448065,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 11,
+      "source": 1,
+      "target": 6,
+      "weight": 0.4239108496352503,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 12,
+      "source": 2,
+      "target": 6,
+      "weight": 0.6351718006920601,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 13,
+      "source": 6,
+      "target": 3,
+      "weight": 1.516792787652732,
+      "delay": 1,
+      "sign": -1,
+      "plastic": true,
+      "frozen": false,
+      "learnable": true,
+      "origin": "grown"
+    },
+    {
+      "id": 14,
+      "source": 0,
+      "target": 7,
+      "weight": 0.7106121731506883,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 15,
+      "source": 1,
+      "target": 7,
+      "weight": 0.5813158019551391,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 16,
+      "source": 2,
+      "target": 7,
+      "weight": 0.7347068300923326,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 17,
+      "source": 7,
+      "target": 4,
+      "weight": 1.770730610124546,
+      "delay": 1,
+      "sign": -1,
+      "plastic": true,
+      "frozen": false,
+      "learnable": true,
+      "origin": "grown"
+    },
+    {
+      "id": 18,
+      "source": 0,
+      "target": 8,
+      "weight": 0.5093399067059828,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 19,
+      "source": 1,
+      "target": 8,
+      "weight": 0.5390106634873801,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 20,
+      "source": 2,
+      "target": 8,
+      "weight": 0.43023414308926633,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 21,
+      "source": 8,
+      "target": 4,
+      "weight": 0.3372849829498692,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": false,
+      "learnable": true,
+      "origin": "grown"
+    },
+    {
+      "id": 22,
+      "source": 0,
+      "target": 9,
+      "weight": 0.7071352838214298,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 23,
+      "source": 1,
+      "target": 9,
+      "weight": 0.7030075281007568,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 24,
+      "source": 2,
+      "target": 9,
+      "weight": 0.6974055935095322,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 25,
+      "source": 9,
+      "target": 4,
+      "weight": 1.6918387771309418,
+      "delay": 1,
+      "sign": -1,
+      "plastic": true,
+      "frozen": false,
+      "learnable": true,
+      "origin": "grown"
+    },
+    {
+      "id": 26,
+      "source": 0,
+      "target": 10,
+      "weight": 0.7757807940466669,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 27,
+      "source": 1,
+      "target": 10,
+      "weight": 0.7730329197509209,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 28,
+      "source": 2,
+      "target": 10,
+      "weight": 0.7234787831007129,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 29,
+      "source": 10,
+      "target": 4,
+      "weight": 0.4951377828803449,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": false,
+      "learnable": true,
+      "origin": "grown"
+    },
+    {
+      "id": 30,
+      "source": 0,
+      "target": 11,
+      "weight": 0.6483706427759486,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 31,
+      "source": 1,
+      "target": 11,
+      "weight": 0.5637232991711127,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 32,
+      "source": 2,
+      "target": 11,
+      "weight": 0.482306381072045,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 33,
+      "source": 11,
+      "target": 4,
+      "weight": 1.8607441700970409,
+      "delay": 1,
+      "sign": -1,
+      "plastic": true,
+      "frozen": false,
+      "learnable": true,
+      "origin": "grown"
+    },
+    {
+      "id": 34,
+      "source": 0,
+      "target": 12,
+      "weight": 0.5530938808318678,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 35,
+      "source": 1,
+      "target": 12,
+      "weight": 0.49992121220075725,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 36,
+      "source": 2,
+      "target": 12,
+      "weight": 0.5433253677188307,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 37,
+      "source": 12,
+      "target": 3,
+      "weight": 0.5668463503047001,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": false,
+      "learnable": true,
+      "origin": "grown"
+    },
+    {
+      "id": 38,
+      "source": 0,
+      "target": 13,
+      "weight": 0.6541159061471381,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 39,
+      "source": 1,
+      "target": 13,
+      "weight": 0.5116757016506501,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 40,
+      "source": 2,
+      "target": 13,
+      "weight": 0.5645077949705269,
+      "delay": 1,
+      "sign": 1,
+      "plastic": true,
+      "frozen": true,
+      "learnable": false,
+      "origin": "grown"
+    },
+    {
+      "id": 41,
+      "source": 13,
+      "target": 3,
+      "weight": 1.6609346955379711,
+      "delay": 1,
+      "sign": -1,
+      "plastic": true,
+      "frozen": false,
+      "learnable": true,
+      "origin": "grown"
+    }
+  ],
+  "spike_trace": {
+    "ticks": 8,
+    "spikes": {
+      "0": [
+        1
+      ],
+      "1": [
+        1
+      ],
+      "2": [
+        1
+      ],
+      "5": [
+        2
+      ],
+      "6": [
+        2
+      ],
+      "7": [
+        2
+      ],
+      "8": [
+        2
+      ],
+      "9": [
+        2
+      ],
+      "10": [
+        2
+      ],
+      "11": [
+        2
+      ],
+      "12": [
+        2
+      ],
+      "13": [
+        2
+      ]
+    }
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "metadata": {
+    "name": "handwired_half_adder",
+    "schema_version": 2,
+    "package_version": "2.0.0",
+    "created_utc": "2026-10-07T17:30:54Z",
+    "seed": 0,
+    "params": {
+      "neuron": {
+        "threshold": 0.5,
+        "v_pos_leak": 0.9,
+        "v_neg_leak": 0.1,
+        "v_reset": -1.0,
+        "refrac_abs": 2,
+        "refrac_rel": 5,
+        "rel_alpha": 1.5,
+        "delay_line_size": 10
+      },
+      "synapse": {
+        "weight_min": 0.0,
+        "weight_max": 1.0,
+        "delay": 1,
+        "round_decimals": null
+      },
+      "sim": {
+        "ticks_per_trial": 8,
+        "readout_ticks": 2,
+        "phase_order": "INHIB_FIRST",
+        "record_spikes": false,
+        "clamp_overlong_delay": false,
+        "strict": true
+      }
+    },
+    "nodes_count": 5,
+    "synapses_count": 7,
+    "layers_count": 3,
+    "learnable_synapses": 0,
+    "learnable_synapse_ratio": 0.0,
+    "git_commit": "6f488c56fae909f906b6602fc4be03c2662b9a08",
+    "notes": [
+      "biointegrator.baselines.handwired.build_half_adder (done/half_adder.py)"
+    ]
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Input_0",
+      "depth": 0,
+      "index": 0,
+      "role": "input",
+      "type": "input",
+      "excitatory": true,
+      "threshold": 0.5,
+      "frozen": false,
+      "v1_id": null
+    },
+    {
+      "id": 1,
+      "label": "Input_1",
+      "depth": 0,
+      "index": 1,
+      "role": "input",
+      "type": "input",
+      "excitatory": true,
+      "threshold": 0.5,
+      "frozen": false,
+      "v1_id": null
+    },
+    {
+      "id": 2,
+      "label": "Hid_0",
+      "depth": 1,
+      "index": 0,
+      "role": "hidden",
+      "type": "hidden",
+      "excitatory": false,
+      "threshold": 0.5,
+      "frozen": false,
+      "v1_id": null
+    },
+    {
+      "id": 3,
+      "label": "Output_0",
+      "depth": 2,
+      "index": 0,
+      "role": "output",
+      "type": "output",
+      "excitatory": true,
+      "threshold": 0.5,
+      "frozen": false,
+      "v1_id": null
+    },
+    {
+      "id": 4,
+      "label": "Output_1",
+      "depth": 2,
+      "index": 1,
+      "role": "output",
+      "type": "output",
+      "excitatory": true,
+      "threshold": 0.5,
+      "frozen": false,
+      "v1_id": null
+    }
+  ],
+  "edges": [
+    {
+      "id": 0,
+      "source": 0,
+      "target": 3,
+      "weight": 1.0,
+      "delay": 2,
+      "sign": 1,
+      "plastic": false,
+      "frozen": false,
+      "learnable": false,
+      "origin": "handwired"
+    },
+    {
+      "id": 1,
+      "source": 1,
+      "target": 3,
+      "weight": 1.0,
+      "delay": 2,
+      "sign": 1,
+      "plastic": false,
+      "frozen": false,
+      "learnable": false,
+      "origin": "handwired"
+    },
+    {
+      "id": 2,
+      "source": 0,
+      "target": 4,
+      "weight": 0.4,
+      "delay": 2,
+      "sign": 1,
+      "plastic": false,
+      "frozen": false,
+      "learnable": false,
+      "origin": "handwired"
+    },
+    {
+      "id": 3,
+      "source": 1,
+      "target": 4,
+      "weight": 0.4,
+      "delay": 2,
+      "sign": 1,
+      "plastic": false,
+      "frozen": false,
+      "learnable": false,
+      "origin": "handwired"
+    },
+    {
+      "id": 4,
+      "source": 0,
+      "target": 2,
+      "weight": 0.4,
+      "delay": 1,
+      "sign": 1,
+      "plastic": false,
+      "frozen": false,
+      "learnable": false,
+      "origin": "handwired"
+    },
+    {
+      "id": 5,
+      "source": 1,
+      "target": 2,
+      "weight": 0.4,
+      "delay": 1,
+      "sign": 1,
+      "plastic": false,
+      "frozen": false,
+      "learnable": false,
+      "origin": "handwired"
+    },
+    {
+      "id": 6,
+      "source": 2,
+      "target": 3,
+      "weight": 2.0,
+      "delay": 1,
+      "sign": -1,
+      "plastic": false,
+      "frozen": false,
+      "learnable": false,
+      "origin": "handwired"
+    }
+  ],
+  "spike_trace": {
+    "ticks": 8,
+    "spikes": {
+      "0": [
+        1
+      ],
+      "1": [
+        1
+      ],
+      "2": [
+        2
+      ],
+      "4": [
+        3
+      ]
+    }
+  }
+}

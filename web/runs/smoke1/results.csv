@@ -1,0 +1,7 @@
+run_id,task,rule,growth,rule_kind,seed,accuracy,accuracy_worst_bit,case_accuracy,learnable_synapse_ratio,learnable_synapses,neurons_total,neurons_hidden,layers,synapses,latency_ticks,spikes_per_case,convergence_epoch,structure_jaccard,bound_gap,budget_violations,energy_proxy,epochs_run,neurons_added,synapses_added,growth_events,wall_time_s,notes
+smoke1,xor2,legacy,none,legacy,0,0.5,0.5,0.5,1.0,2,3,0,2,2,1,1.0,,,-1,,0.215,6,0,0,0,0.004,v1-control
+smoke1,xor2,legacy,none,legacy,1,0.5,0.5,0.5,1.0,2,3,0,2,2,1,1.0,,,-1,,0.18,6,0,0,0,0.004,v1-control
+smoke1,xor2,graded_trace,none,graded_trace,0,0.25,0.25,0.25,1.0,2,3,0,2,2,1,1.25,,,-1,,0.435,6,0,0,0,0.004,
+smoke1,xor2,graded_trace,none,graded_trace,1,0.5,0.5,0.5,1.0,2,3,0,2,2,1,1.5,,,-1,,0.52,6,0,0,0,0.004,
+smoke1,xor2,cascade,residual_cascade,cascade,0,0.5,0.5,0.5,0.75,6,5,2,2,8,2,1.25,,,1,,1.737721,6,2,6,1,0.004,
+smoke1,xor2,cascade,residual_cascade,cascade,1,0.5,0.5,0.5,0.428571,6,7,4,2,14,2,1.5,,,3,,2.28833,6,4,12,2,0.005,

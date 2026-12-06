@@ -1,0 +1,6 @@
+{
+  "name": "biointegrator-web-tests",
+  "private": true,
+  "type": "module",
+  "description": "Node-side tests for the BioIntegrator V2 web viewer (engine parity against the Python core)."
+}

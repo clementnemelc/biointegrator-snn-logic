@@ -1,0 +1,71 @@
+{
+  "phase": 1,
+  "alu": "4-bit ADD/AND/OR/XOR, 2-bit select",
+  "n_inputs": 10,
+  "n_outputs": 4,
+  "rows": 1024,
+  "per_bit": [
+    {
+      "error_size": 512,
+      "cubes": 7,
+      "greedy": 6,
+      "milp": 6,
+      "selected": 6
+    },
+    {
+      "error_size": 512,
+      "cubes": 11,
+      "greedy": 10,
+      "milp": 10,
+      "selected": 10
+    },
+    {
+      "error_size": 512,
+      "cubes": 21,
+      "greedy": 20,
+      "milp": 20,
+      "selected": 20
+    },
+    {
+      "error_size": 512,
+      "cubes": 41,
+      "greedy": 40,
+      "milp": 40,
+      "selected": 40
+    }
+  ],
+  "unique_cubes": 76,
+  "selected_total": 76,
+  "neurons": 90,
+  "synapses": 475,
+  "depth": 3,
+  "T_min": 3,
+  "engine_bit": 1.0,
+  "engine_case": 1.0,
+  "weight_bits": 1,
+  "max_threshold": 6,
+  "fan_in": {
+    "3": 14,
+    "4": 8,
+    "5": 15,
+    "6": 27,
+    "7": 8,
+    "8": 4
+  },
+  "op_active": {
+    "0": 60,
+    "1": 15,
+    "2": 50,
+    "3": 8
+  },
+  "op_exclusive": {
+    "0": 11,
+    "1": 4,
+    "2": 4
+  },
+  "rtl_gate_estimate": 68,
+  "rtl_ratio_threshold_gates": 1.1764705882352942,
+  "two_input_equivalent": 395,
+  "rtl_ratio_two_input": 5.8088235294117645,
+  "runtime_seconds": 0.47896939999918686
+}

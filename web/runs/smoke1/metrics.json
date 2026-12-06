@@ -1,0 +1,56 @@
+{
+  "nodes": 3,
+  "synapses": 2,
+  "layers": 2,
+  "hidden": 0,
+  "learnable_synapses": 2,
+  "learnable_ratio": 1.0,
+  "critical_path_ticks": 1,
+  "energy_proxy": 0.43,
+  "seed": 0,
+  "task": {
+    "name": "xor2",
+    "n_inputs": 2,
+    "n_outputs": 1,
+    "n_patterns": 4,
+    "ticks": 8,
+    "readout_ticks": 2,
+    "readout_mode": "any_tick",
+    "temporal": false,
+    "has_reference_topology": false,
+    "intermediate_target_depths": [],
+    "tags": {},
+    "description": "2-input XOR (not linearly separable)."
+  },
+  "condition": {
+    "task": "xor2",
+    "rule": "legacy",
+    "seed": 0,
+    "epochs_run": 120
+  },
+  "accuracy": 0.5,
+  "accuracy_worst_bit": 0.5,
+  "case_accuracy": 0.5,
+  "spikes_per_case": 1.0,
+  "convergence_epoch": null,
+  "budget_violations": [],
+  "cost": {
+    "neurons": 3,
+    "synapses": 2,
+    "layers": 2,
+    "hidden_neurons": 0,
+    "max_fan_in": 2,
+    "max_fan_out": 1,
+    "critical_path_ticks": 1,
+    "spikes_per_inference": 1.0,
+    "energy_proxy": 0.43,
+    "mapping_feasible": null,
+    "violations": [],
+    "learnable_synapses": 2,
+    "learnable_synapse_ratio": 1.0,
+    "notes": [
+      "energy_proxy = sum over synapses (pre_spike_count[pre] * |weight|) [dimensionless proxy for comparison between architectures, not a measured energy]",
+      "spike counts not supplied: assumed 1.0 spike per neuron over the window (documented neutral fallback)"
+    ]
+  }
+}

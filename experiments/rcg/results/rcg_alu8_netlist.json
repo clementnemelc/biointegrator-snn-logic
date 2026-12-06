@@ -1,0 +1,34 @@
+{
+  "alu": "8-bit ADD/SUB/AND/OR/XOR/SLT/SLL/SRL, 3-bit select",
+  "n_inputs": 19,
+  "n_outputs": 8,
+  "rows": 524288,
+  "gates": 350,
+  "synapses": 968,
+  "depth": 13,
+  "T_min_estimate": 14,
+  "bad_bits": 0,
+  "fan_in": {
+    "2": 249,
+    "3": 9,
+    "4": 64,
+    "5": 6,
+    "6": 5,
+    "7": 11,
+    "8": 4,
+    "9": 2
+  },
+  "weight_bits": 1,
+  "gates_per_bit": 43.75,
+  "runtime_seconds": 0.34661749999941094,
+  "per_op": {
+    "ADD": "shared block",
+    "SUB": "shared block",
+    "AND": "shared block",
+    "OR": "shared block",
+    "XOR": "shared block",
+    "SLT": "shared block",
+    "SLL": "shared block",
+    "SRL": "shared block"
+  }
+}

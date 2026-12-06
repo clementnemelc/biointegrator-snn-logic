@@ -1,0 +1,5 @@
+# Local scratch: pytest scratch directories, bisect helpers, checkouts.
+.tmp/
+# Node artefacts (the viewer itself needs none of these).
+node_modules/
+package-lock.json

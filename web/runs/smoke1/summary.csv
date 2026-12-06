@@ -1,0 +1,4 @@
+task,rule,growth,rule_kind,n_seeds,accuracy_mean,accuracy_std,accuracy_worst,accuracy_worst_bit_mean,case_accuracy_mean,seed_success_rate,convergence_epoch_median,converged_seeds,learnable_synapse_ratio_mean,learnable_synapse_ratio_std,neurons_hidden_min,neurons_hidden_median,neurons_hidden_max,synapses_mean,latency_ticks_mean,spikes_per_case_mean,structure_jaccard_mean,bound_gap_median,budget_violation_runs,energy_proxy_mean
+xor2,cascade,residual_cascade,cascade,2,0.5,0.0,0.5,0.5,0.5,0.0,,0,0.589286,0.160715,2.0,3.0,4.0,11.0,2.0,1.375,,2.0,0,2.013
+xor2,graded_trace,none,graded_trace,2,0.375,0.125,0.25,0.375,0.375,0.0,,0,1.0,0.0,0.0,0.0,0.0,2.0,1.0,1.375,,-1.0,0,0.4775
+xor2,legacy,none,legacy,2,0.5,0.0,0.5,0.5,0.5,0.0,,0,1.0,0.0,0.0,0.0,0.0,2.0,1.0,1.0,,-1.0,0,0.1975

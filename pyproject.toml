@@ -1,0 +1,68 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biointegrator"
+version = "2.0.0"
+description = "BioIntegrator V2 - a three-layer spiking neural network simulator for comparing local learning rules and structural growth policies on-chip-compatible hardware constraints."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "BioIntegrator contributors" }]
+keywords = [
+    "spiking neural network",
+    "local learning rule",
+    "three-factor rule",
+    "reward-modulated plasticity",
+    "eligibility trace",
+    "cascade correlation",
+    "neuromorphic hardware",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+graph = ["networkx>=3.0"]
+plot = ["matplotlib>=3.7"]
+dev = ["pytest>=7.0", "networkx>=3.0", "matplotlib>=3.7"]
+
+[project.scripts]
+biointegrator-run = "biointegrator.bench.run:main"
+biointegrator-report = "biointegrator.bench.report:main"
+biointegrator-export = "biointegrator.io.export:main"
+biointegrator-web = "biointegrator.viz.export_web:main"
+
+[tool.setuptools]
+packages = [
+    "biointegrator",
+    "biointegrator.core",
+    "biointegrator.plasticity",
+    "biointegrator.growth",
+    "biointegrator.structure",
+    "biointegrator.cost",
+    "biointegrator.bench",
+    "biointegrator.baselines",
+    "biointegrator.io",
+    "biointegrator.viz",
+    "biointegrator.tests",
+]
+
+#: The matplotlib figure exporter is optional and only used by ``viz/figures.py``.
+[tool.setuptools.package-data]
+biointegrator = ["py.typed"]
+
+[tool.pytest.ini_options]
+#: ``web/tests`` holds the browser-engine parity tests and the artifact tests of
+#: the static viewer; they are part of the suite because a viewer that disagrees
+#: with the engine would silently invalidate every measurement it displays.
+testpaths = ["biointegrator/tests", "web/tests"]
+addopts = "-q"
+filterwarnings = ["error::DeprecationWarning:biointegrator.*"]

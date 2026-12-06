@@ -1,0 +1,57 @@
+{
+  "alu": "8-bit ADD/SUB/AND/OR/XOR/SLT/SLL/SRL, 3-bit select",
+  "n_inputs": 19,
+  "n_outputs": 8,
+  "rows": 524288,
+  "gates": 434,
+  "synapses": 1412,
+  "depth": 8,
+  "T_min_estimate": 9,
+  "bad_bits": 0,
+  "per_op_mismatch_bits": {
+    "ADD": 0,
+    "SUB": 0,
+    "AND": 0,
+    "OR": 0,
+    "XOR": 0,
+    "SLT": 0,
+    "SLL": 0,
+    "SRL": 0
+  },
+  "fan_in": {
+    "2": 201,
+    "3": 70,
+    "4": 100,
+    "5": 30,
+    "6": 13,
+    "7": 11,
+    "8": 4,
+    "9": 2,
+    "15": 3
+  },
+  "weight_bits": 1,
+  "gates_per_bit": 54.25,
+  "runtime_seconds": 0.3541410000034375,
+  "engine_sample_size": 1034,
+  "engine_sample_bit": {
+    "9": 1.0,
+    "10": 1.0
+  },
+  "engine_sample_case": {
+    "9": 1.0,
+    "10": 1.0
+  },
+  "engine_neurons": 453,
+  "engine_synapses": 1412,
+  "engine_layers": 9,
+  "per_op": {
+    "ADD": "shared block",
+    "SUB": "shared block",
+    "AND": "shared block",
+    "OR": "shared block",
+    "XOR": "shared block",
+    "SLT": "shared block",
+    "SLL": "shared block",
+    "SRL": "shared block"
+  }
+}

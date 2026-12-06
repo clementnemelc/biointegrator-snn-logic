@@ -1,0 +1,66 @@
+{
+  "phase": "1-decomposed",
+  "alu": "4-bit ADD/AND/OR/XOR, 2-bit select",
+  "n_inputs": 10,
+  "n_outputs": 4,
+  "rows": 1024,
+  "subnets": [
+    {
+      "op": "ADD",
+      "cubes": [
+        2,
+        6,
+        16,
+        36
+      ]
+    },
+    {
+      "op": "AND",
+      "cubes": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "op": "OR",
+      "cubes": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "op": "XOR",
+      "cubes": [
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  ],
+  "subnet_cubes": 80,
+  "subnet_or": 16,
+  "mux_and": 16,
+  "mux_or": 4,
+  "gates": 116,
+  "neurons": 126,
+  "synapses": 452,
+  "depth": 5,
+  "T_min": 5,
+  "engine_bit": 1.0,
+  "engine_case": 1.0,
+  "weight_bits": 1,
+  "fan_in": {
+    "1": 8,
+    "2": 14,
+    "3": 4,
+    "4": 18,
+    "5": 28,
+    "6": 8
+  },
+  "runtime_seconds": 0.7655234999983804
+}

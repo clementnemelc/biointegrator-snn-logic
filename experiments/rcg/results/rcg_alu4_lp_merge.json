@@ -1,0 +1,47 @@
+{
+  "phase": "1-flat-lp-merge",
+  "alu": "4-bit ADD/AND/OR/XOR, 2-bit select",
+  "n_inputs": 10,
+  "n_outputs": 4,
+  "rows": 1024,
+  "per_bit": [
+    {
+      "cubes": 6,
+      "merged": 3
+    },
+    {
+      "cubes": 10,
+      "merged": 6
+    },
+    {
+      "cubes": 20,
+      "merged": 9
+    },
+    {
+      "cubes": 40,
+      "merged": 18
+    }
+  ],
+  "hidden_gates": 36,
+  "gates": 40,
+  "neurons": 50,
+  "synapses": 257,
+  "depth": 3,
+  "T_min": 3,
+  "engine_bit": 1.0,
+  "engine_case": 1.0,
+  "max_weight": 40,
+  "max_theta": 40,
+  "weight_bits": 7,
+  "fan_in": {
+    "3": 2,
+    "4": 6,
+    "5": 6,
+    "6": 8,
+    "7": 4,
+    "8": 6,
+    "9": 3,
+    "10": 1
+  },
+  "runtime_seconds": 92.48503170000185
+}

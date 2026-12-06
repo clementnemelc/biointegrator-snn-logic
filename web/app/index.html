@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BioIntegrator V2 Viewer</title>
+    <meta
+      name="description"
+      content="Viewer for BioIntegrator V2 spiking networks: schema-2 graph documents, legacy V1 models, spike traces, cost and budget metrics."
+    />
+    <link rel="stylesheet" href="/app/styles.css" />
+  </head>
+  <body>
+    <div id="root">
+      <noscript>
+        This viewer needs JavaScript. It runs entirely in the browser and sends no
+        data anywhere.
+      </noscript>
+    </div>
+    <div id="boot-error" hidden></div>
+    <script type="module">
+      /* The page owns mounting: boot.js is a pure module with no side effect, which
+       * is what lets the offline bundle import it and choose its own moment (and
+       * lets the tests import it without starting a viewer). */
+      import { boot } from '/app/js/boot.js';
+      boot(document.getElementById('root'));
+    </script>
+  </body>
+</html>

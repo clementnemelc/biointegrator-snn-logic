@@ -1,0 +1,20 @@
+{
+  "scope": "4-bit comparator blocks used by the depth-8 8-bit ALU netlist",
+  "LT4": {
+    "before": {"gates": 15, "synapses": 79},
+    "after": {"gates": 2, "synapses": 18},
+    "saved": {"gates": 13, "synapses": 61}
+  },
+  "GT4": {
+    "before": {"gates": 15, "synapses": 79},
+    "after": {"gates": 2, "synapses": 18},
+    "saved": {"gates": 13, "synapses": 61}
+  },
+  "projected_full_netlist": {
+    "blocks": 3,
+    "gates": 395,
+    "synapses": 1229,
+    "depth": 8,
+    "note": "projection only; not rewired or re-verified on 524k rows"
+  }
+}

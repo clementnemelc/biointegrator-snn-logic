@@ -1,0 +1,13 @@
+task,rule,growth,rule_kind,n_seeds,accuracy_mean,accuracy_std,accuracy_worst,accuracy_worst_bit_mean,case_accuracy_mean,seed_success_rate,convergence_epoch_median,converged_seeds,learnable_synapse_ratio_mean,learnable_synapse_ratio_std,neurons_hidden_min,neurons_hidden_median,neurons_hidden_max,synapses_mean,latency_ticks_mean,spikes_per_case_mean,structure_jaccard_mean,bound_gap_median,budget_violation_runs,energy_proxy_mean
+full_adder,cascade,residual_cascade,cascade,3,0.645833,0.029463,0.625,0.5,0.375,0.0,,0,0.354037,0.004392,9.0,9.0,10.0,43.333,2.0,6.042,0.0,8.0,0,14.8041
+full_adder,current,residual_cascade,current,3,0.770833,0.179215,0.5625,0.75,0.708333,0.333333,44.0,1,0.454545,0.0,4.0,4.0,4.0,22.0,2.0,4.0,0.0,3.0,0,5.6904
+full_adder,graded,residual_cascade,graded,3,0.6875,0.0,0.6875,0.5,0.5,0.0,,0,0.357143,0.0,9.0,9.0,9.0,42.0,2.0,5.958,0.0,8.0,0,15.0575
+full_adder,graded_trace,residual_cascade,graded_trace,3,0.645833,0.029463,0.625,0.5,0.375,0.0,,0,0.354037,0.004392,9.0,9.0,10.0,43.333,2.0,6.042,0.0,8.0,0,14.8041
+half_adder,cascade,residual_cascade,cascade,3,0.5,0.102062,0.375,0.416667,0.25,0.0,,0,0.473118,0.038016,4.0,4.0,9.0,21.0,2.0,1.917,,3.0,0,3.5374
+half_adder,current,residual_cascade,current,3,0.708333,0.058926,0.625,0.416667,0.416667,0.0,,0,0.5,0.0,4.0,4.0,4.0,16.0,2.0,1.417,,3.0,0,2.4544
+half_adder,graded,residual_cascade,graded,3,0.541667,0.058926,0.5,0.5,0.416667,0.0,,0,0.473118,0.038016,4.0,4.0,9.0,21.0,2.0,1.667,,3.0,0,3.5095
+half_adder,graded_trace,residual_cascade,graded_trace,3,0.5,0.102062,0.375,0.416667,0.25,0.0,,0,0.473118,0.038016,4.0,4.0,9.0,21.0,2.0,1.917,,3.0,0,3.5374
+multiplier2x2,cascade,residual_cascade,cascade,3,0.78125,0.0,0.78125,0.625,0.4375,0.0,,0,0.313658,0.002343,19.0,19.0,20.0,112.667,2.0,14.854,0.0,,0,44.451
+multiplier2x2,current,residual_cascade,current,3,0.739583,0.007366,0.734375,0.583333,0.4375,0.0,,0,0.368421,0.0,12.0,12.0,12.0,76.0,2.0,10.542,0.0,,0,21.8669
+multiplier2x2,graded,residual_cascade,graded,3,0.78125,0.0,0.78125,0.625,0.4375,0.0,,0,0.319121,0.005382,17.0,19.0,19.0,107.667,2.0,14.312,0.0,,0,42.3085
+multiplier2x2,graded_trace,residual_cascade,graded_trace,3,0.78125,0.0,0.78125,0.625,0.4375,0.0,,0,0.313658,0.002343,19.0,19.0,20.0,112.667,2.0,14.854,0.0,,0,44.451
