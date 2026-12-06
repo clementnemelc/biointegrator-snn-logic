@@ -176,14 +176,14 @@ Phase 3（MUL 16-bit output 或 instruction decode）再量規模與精度。
 ## 8. 重現與輸出
 
 ```bash
-python biointergator-v2/experiments/rcg/rcg_alu4.py
+python experiments/rcg/rcg_alu4.py
 ```
 
 輸出：
 
 - `_v2_smoke/rcg_alu4/result.json`
 - `_v2_smoke/rcg_alu4/network_v2.json`（schema v2，round-trip 1,024/1,024）
-- `biointergator-v2/experiments/rcg/rcg_alu4.py`
+- `experiments/rcg/rcg_alu4.py`
 
 ```
 Phase 1 flat RCG: 76 cubes + 4 OR, 90 neurons, 475 synapses, T=3, 1024/1024, 0.48 s

@@ -1,6 +1,6 @@
 """Tests for :mod:`biointegrator.structure.metrics` and :mod:`biointegrator.structure.bounds`.
 
-Run from the ``biointergator-v2`` directory::
+Run from the repo root::
 
     python -m pytest biointegrator/tests/test_structure.py -q
 

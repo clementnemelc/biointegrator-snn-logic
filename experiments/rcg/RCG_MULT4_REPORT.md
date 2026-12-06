@@ -189,8 +189,8 @@ RCG 不是 local plasticity；它是：
 ## 6. 重現與輸出
 
 ```bash
-python biointergator-v2/experiments/rcg/rcg_mult4.py       # cube + MILP: 942 synapses
-python biointergator-v2/experiments/rcg/rcg_lp_merge.py   # + LP merge: 739 synapses
+python experiments/rcg/rcg_mult4.py       # cube + MILP: 942 synapses
+python experiments/rcg/rcg_lp_merge.py   # + LP merge: 739 synapses
 ```
 
 輸出：
@@ -199,7 +199,7 @@ python biointergator-v2/experiments/rcg/rcg_lp_merge.py   # + LP merge: 739 syna
 - `_v2_smoke/rcg_mult4/network.json`：每個 bit 的 cube（mask、value、weights、threshold）與統計。
 - `_v2_smoke/rcg_lp_merge/network_v2.json`：LP-merged schema-v2 網路（已 round-trip 驗證 100%）。
 - `_v2_smoke/rcg_lp_merge/network.json`：每個 bit 的 merged gates（weights、theta、kind）與統計。
-- `biointergator-v2/experiments/rcg/rcg_mult4.py`、`rcg_lp_merge.py`：實作。
+- `experiments/rcg/rcg_mult4.py`、`rcg_lp_merge.py`：實作。
 
 ```
 RCG cube+MILP:  144 cubes + 8 OR, 160 neurons, 942 synapses, T=3, 256/256

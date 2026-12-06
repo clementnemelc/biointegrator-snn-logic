@@ -143,8 +143,8 @@ RTL 估計：68 個 2-input gates（ADD 20 + AND/OR/XOR 12 + 4:1 mux 36）。
 ## 8. 重現
 
 ```bash
-python biointergator-v2/experiments/rcg/rcg_alu4.py
-python biointergator-v2/experiments/rcg/rcg_alu4_lp_merge.py
+python experiments/rcg/rcg_alu4.py
+python experiments/rcg/rcg_alu4_lp_merge.py
 ```
 
 輸出：

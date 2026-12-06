@@ -185,14 +185,14 @@ RTL 估計仍是 68 個 2-input gates（ripple-carry ADD 20 + AND/OR/XOR 12 + 4:
 ## 7. 重現與輸出
 
 ```bash
-python biointergator-v2/experiments/rcg/rcg_alu4.py             # flat: 80 gates / 475 synapses / T=3
-python biointergator-v2/experiments/rcg/rcg_alu4_decomposed.py  # decomposed: 116 gates / 452 synapses / T=5
+python experiments/rcg/rcg_alu4.py             # flat: 80 gates / 475 synapses / T=3
+python experiments/rcg/rcg_alu4_decomposed.py  # decomposed: 116 gates / 452 synapses / T=5
 ```
 
 輸出：
 
 - `_v2_smoke/rcg_alu4_decomposed/result.json`
-- `biointergator-v2/experiments/rcg/rcg_alu4_decomposed.py`
+- `experiments/rcg/rcg_alu4_decomposed.py`
 
 ```
 Flat:       80 gates, 90 neurons, 475 synapses, depth 3, T=3, 1024/1024

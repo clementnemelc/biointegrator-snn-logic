@@ -173,7 +173,7 @@ RTL 8-bit 估計（2-input gates）：
 ## 7. 輸出
 
 - `_v2_smoke/rcg_alu8_netlist/result.json`
-- `biointergator-v2/experiments/rcg/rcg_alu8_netlist.py`
+- `experiments/rcg/rcg_alu8_netlist.py`
 - 邏輯驗證：8 個 output bitset 與 expected bitset 完全相等，`bad_bits=0`。
 
 ```

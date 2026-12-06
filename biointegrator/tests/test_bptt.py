@@ -13,7 +13,7 @@ The file checks four separate things:
 * the engine-scored accuracy and the transfer gap are reported honestly, so a
   large gap shows up as a number instead of as a silence.
 
-Run from the ``biointergator-v2`` directory::
+Run from the repo root::
 
     python -m pytest biointegrator/tests/test_bptt.py -q
 
